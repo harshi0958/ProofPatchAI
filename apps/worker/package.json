@@ -1,0 +1,11 @@
+﻿{
+    "private":  true,
+    "name":  "@proofpatch/worker",
+    "version":  "1.0.0",
+    "type":  "module",
+    "scripts":  {
+                    "build":  "tsc -p tsconfig.json",
+                    "dev":  "tsx watch src/worker.ts",
+                    "start":  "node dist/worker.js"
+                }
+}

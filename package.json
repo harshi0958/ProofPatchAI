@@ -1,0 +1,19 @@
+{
+  "name": "proofpatch-ai",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -n API,WEB -c blue,green \"npm run dev --workspace @proofpatch/api\" \"npm run dev --workspace @proofpatch/web\"",
+    "build": "npm run build --workspace @proofpatch/api && npm run build --workspace @proofpatch/web",
+    "test": "npm run test --workspace @proofpatch/api",
+    "lint": "npm run lint --workspace @proofpatch/web"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

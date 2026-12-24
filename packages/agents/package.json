@@ -1,0 +1,6 @@
+﻿{
+    "private":  true,
+    "name":  "@proofpatch/agents",
+    "version":  "1.0.0",
+    "type":  "module"
+}
